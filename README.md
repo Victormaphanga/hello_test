@@ -1,2 +1,2 @@
-# hello_test
+# bwconfig
 setting Up Git
